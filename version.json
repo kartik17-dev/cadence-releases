@@ -1,0 +1,27 @@
+{
+  "android": {
+    "versionCode": 11,
+    "versionName": "1.0.10",
+    "apkUrl": "https://github.com/kartik17-dev/cadence-releases/releases/download/v1.0.10/Cadence-Android-1.0.10.apk",
+    "changelog": "Added built-in 1-tap in-app OTA auto-updater with progress bar and manual Check for updates button in Account settings."
+  },
+  "windows": {
+    "electron": {
+      "version": "1.0.1",
+      "installerUrl": "https://github.com/kartik17-dev/cadence-releases/releases/download/v1.0.9/Cadence-Setup-1.0.1.exe",
+      "portableUrl": "https://github.com/kartik17-dev/cadence-releases/releases/download/v1.0.9/Cadence-Portable-1.0.1.exe"
+    },
+    "rust": {
+      "version": "1.0.2",
+      "installerUrl": "https://github.com/kartik17-dev/cadence-releases/releases/download/v1.0.9/Cadence-Rust-Setup-1.0.2.exe",
+      "portableUrl": "https://github.com/kartik17-dev/cadence-releases/releases/download/v1.0.9/Cadence-Rust-Portable-1.0.2.exe"
+    }
+  },
+  "ios": {
+    "version": "1.0.0",
+    "ipaUrl": "https://github.com/kartik17-dev/cadence-releases/releases/download/v1.0.9/Cadence.ipa"
+  },
+  "webUrl": "https://cadence-music-one.vercel.app",
+  "websiteUrl": "https://cadence-website-snowy.vercel.app",
+  "updatedAt": "2027-01-01T03:46:00+05:30"
+}
